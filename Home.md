@@ -12,7 +12,7 @@ Spade Magic, inspired from EventBrite and HipCamp, is a social media application
 ## [Database Schema](https://github.com/jborja-one/spade-magick-project/wiki/Database-Schema "Named link title") 
 > Schema of the PostgresQL database
 
-## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/API-Documentation "Named link title") 
+## [API Documentation](https://github.com/jborja-one/spade-magick-project/wiki/API-Documentation "Named link title") 
 > API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Frontend Routes](https://github.com/88joonyc/TheFastandtheCurious/wiki/Frontend-Routes "Named link title") 
