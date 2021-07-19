@@ -9,7 +9,7 @@ Spade Magic, inspired from EventBrite and HipCamp, is a social media application
 ## [User Stories](https://github.com/jborja-one/spade-magick-project/wiki/User-Stories "Named link title") 
 > List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/Database-Schema "Named link title") 
+## [Database Schema](https://github.com/jborja-one/spade-magick-project/wiki/Database-Schema "Named link title") 
 > Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/88joonyc/TheFastandtheCurious/wiki/API-Documentation "Named link title") 
