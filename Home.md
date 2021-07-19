@@ -6,7 +6,7 @@ Spade Magic, inspired from EventBrite and HipCamp, is a social media application
 ## [Feature List](https://github.com/jborja-one/spade-magick-project/wiki/Feature-List/ "Named link title")
 > List of features needed for the minimum viable product, MVP
 
-## [User Stories](https://github.com/88joonyc/TheFastandtheCurious/wiki/User-Stories "Named link title") 
+## [User Stories](https://github.com/jborja-one/spade-magick-project/wiki/User-Stories "Named link title") 
 > List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/88joonyc/TheFastandtheCurious/wiki/Database-Schema "Named link title") 
