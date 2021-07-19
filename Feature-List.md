@@ -11,11 +11,11 @@ Spade Magic, inspired from the design and functionality of Eventbrite and HipCam
 ## 3. Posts
 * Logged in users will be able to create an Illusion
 * An Illusion consists of:
- 
-      Image: It will receive a valid image URL address. 
-      Category: Choose from a variety of schools of magic.
-      Description: It will require a brief description of the effect.
-      Steps (which will be optional): A step by step rundown on how to perform the Illusion.
+
+   ##### Image: It will receive a valid image URL address. 
+   ##### Category: Choose from a variety of schools of magic.
+   ##### Description: It will require a brief description of the effect.
+   ##### Steps (which will be optional): A step by step rundown on how to perform the Illusion.
 
 
 
