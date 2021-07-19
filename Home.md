@@ -18,4 +18,3 @@ Spade Magic, inspired from EventBrite and HipCamp, is a social media application
 ## [Frontend Routes](https://github.com/jborja-one/spade-magick-project/wiki/Frontend-Routes "Named link title") 
 > Routes that return an HTML page that the user can interact with
 
-Visit our live app powered by Heroku [here]("" "Named link title")
