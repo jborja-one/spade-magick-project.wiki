@@ -15,7 +15,7 @@ Spade Magic, inspired from EventBrite and HipCamp, is a social media application
 ## [API Documentation](https://github.com/jborja-one/spade-magick-project/wiki/API-Documentation "Named link title") 
 > API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes](https://github.com/88joonyc/TheFastandtheCurious/wiki/Frontend-Routes "Named link title") 
+## [Frontend Routes](https://github.com/jborja-one/spade-magick-project/wiki/Frontend-Routes "Named link title") 
 > Routes that return an HTML page that the user can interact with
 
-Visit our live app powered by Heroku [here](https://thefastandthecurious.herokuapp.com/users/login "Named link title")
+Visit our live app powered by Heroku [here]("" "Named link title")
