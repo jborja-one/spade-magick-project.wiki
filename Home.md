@@ -3,7 +3,7 @@ This is a place where seasoned magicians and magic aficionados can come together
 
 Spade Magic, inspired from EventBrite and HipCamp, is a social media application that allows users to publicly share their own creations, show off their skills, or simply show their interest in the art.
 
-## [Feature List](https://github.com/88joonyc/TheFastandtheCurious/wiki/MVP-Feature-List/ "Named link title")
+## [Feature List](https://github.com/jborja-one/spade-magick-project/wiki/Feature-List/ "Named link title")
 > List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/88joonyc/TheFastandtheCurious/wiki/User-Stories "Named link title") 
